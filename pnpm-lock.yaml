@@ -1,0 +1,76 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      '@quenty/loader':
+        specifier: ^10.13.0
+        version: 10.13.0
+      '@quenty/servicebag':
+        specifier: ^11.23.0
+        version: 11.23.0
+
+packages:
+
+  '@quenty/baseobject@10.18.0':
+    resolution: {integrity: sha512-Fyc4iPGUhfedKdselaZnBwXe2cY90VmTzEKkTSPAX4B8sL44BSylh9HS3qVMJjOO3zRNn081uir5N6CV4f8R/g==}
+
+  '@quenty/loader@10.13.0':
+    resolution: {integrity: sha512-NvfdiYVMnJnSZJmhy0lPqrpQE8UGNoMgHvs+BfpAaStIvyPjXckEdpBbUQ89Xeo5bX5NcWmsB78zP55Ry+pVKA==}
+
+  '@quenty/maid@3.14.0':
+    resolution: {integrity: sha512-0wWkeLl7xW7QdDAlOs08STm+XEdBWinLkaEO9IbGZdjppIX4Cir38nYNMbwjB2ZkAWYxdIDSj6g1LdfOdjTJpQ==}
+
+  '@quenty/nevermore-test-runner@1.8.0':
+    resolution: {integrity: sha512-pi3tfn7215AaQZmmWmD5GTS+d+NLCaBbBd0cI9GkHXux+y4QuRS7jNHQmVhQu4Sa5J/s2O8eSLPeBdIqVytuEA==}
+
+  '@quenty/servicebag@11.23.0':
+    resolution: {integrity: sha512-CXVtBJd8mf3F/diQ0dOOpn/F8aTc3OhfZS3AkIU6OyguoYKWhdYdUzXg7sOBTmso41h0/08En+t3fhSg6auC8Q==}
+
+  '@quenty/signal@7.15.0':
+    resolution: {integrity: sha512-avM7FmEXAl6DwoeILKZamF0ASzbssncTVF4mS2XcYFX4cxQqvcQVS4aDKhMIEBQC509tzUvYrpUa9HNB/shLig==}
+
+  '@quentystudios/jest-lua@3.10.0-quenty.3':
+    resolution: {integrity: sha512-uPKcBZ7iTY6n7HQAhPW7cZ6PWnMG3Es52kMzRZ9EjrDYN8PaJZSuznrKYChHLR43eErZXAQKhJ0Sq4AF4F5GsQ==}
+
+snapshots:
+
+  '@quenty/baseobject@10.18.0':
+    dependencies:
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+
+  '@quenty/loader@10.13.0': {}
+
+  '@quenty/maid@3.14.0':
+    dependencies:
+      '@quenty/loader': 10.13.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
+
+  '@quenty/nevermore-test-runner@1.8.0':
+    dependencies:
+      '@quenty/loader': 10.13.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
+
+  '@quenty/servicebag@11.23.0':
+    dependencies:
+      '@quenty/baseobject': 10.18.0
+      '@quenty/loader': 10.13.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quenty/signal': 7.15.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
+
+  '@quenty/signal@7.15.0':
+    dependencies:
+      '@quenty/loader': 10.13.0
+      '@quenty/maid': 3.14.0
+      '@quenty/nevermore-test-runner': 1.8.0
+      '@quentystudios/jest-lua': 3.10.0-quenty.3
+
+  '@quentystudios/jest-lua@3.10.0-quenty.3': {}
